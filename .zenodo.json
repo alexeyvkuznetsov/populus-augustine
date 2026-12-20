@@ -1,0 +1,41 @@
+{
+  "title": "Populus и лексика человеческих общностей в корпусе Аврелия Августина. Код, результаты и интерактивное приложение",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Kuznetsov, Alexey V.",
+      "orcid": "0000-0003-4755-250X",
+      "affiliation": "Institute of World History of the Russian Academy of Sciences"
+    }
+  ],
+  "description": "<p>Материалы к статье А. В. Кузнецова «Populus и лексика человеческих общностей в корпусе Аврелия Августина: дистрибутивно-семантический и сетевой анализ» (Историческая информатика. 2026. № 3. С. 53–78). DOI статьи — <a href=\"https://doi.org/10.7256/2585-7797.2026.3.82449\">10.7256/2585-7797.2026.3.82449</a>.</p><p>Исследование сопоставляет одиннадцать латинских обозначений человеческих общностей с семью словами, обозначающими право, справедливость, любовь, согласие и мир. В архив входят два ноутбука Jupyter, их HTML-версии, таблицы CSV, рисунки, приложение в PDF и интерактивная визуализация основной сети и 18 локальных сетей. Для просмотра откройте html/populus_augustine.html в браузере.</p><p>Research software and supplementary materials for a study of the Latin vocabulary of human communities in the works of Augustine of Hippo. The analysis uses a published Word2Vec model. The main network contains 232 lemmas, 1,397 edges and eight Leiden communities. The offline dashboard can be used without Python. The source corpus and model are not distributed in this release.</p><p>Licenses: MIT for original code. CC BY 4.0 for the author’s original research tables, figures and text. Third-party components retain their own licenses. The journal article is a separate publication.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "language": "rus",
+  "keywords": [
+    "Augustine of Hippo",
+    "Latin",
+    "populus",
+    "historical semantics",
+    "distributional semantics",
+    "word embeddings",
+    "Word2Vec",
+    "network analysis",
+    "digital humanities",
+    "Аврелий Августин",
+    "историческая информатика"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.7256/2585-7797.2026.3.82449",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/eehvrangbaek/aug_will_love",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ]
+}
