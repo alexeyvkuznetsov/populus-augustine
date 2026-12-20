@@ -6,6 +6,8 @@ message: >-
 type: software
 title: "Populus и лексика человеческих общностей в корпусе Аврелия Августина. Код, результаты и интерактивное приложение"
 version: "1.0.0"
+date-released: 2026-12-20
+doi: "10.5281/zenodo.25457306"
 authors:
   - family-names: Kuznetsov
     given-names: Alexey V.
